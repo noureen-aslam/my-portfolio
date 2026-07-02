@@ -1,61 +1,72 @@
 "use client";
 
-import React, { HTMLAttributes } from "react";
+import React from "react";
 import clsx from "clsx";
 
-interface CardContainerProps extends HTMLAttributes<HTMLDivElement> {
-  children: React.ReactNode;
-}
-
-export const CardContainer: React.FC<CardContainerProps> = ({ children, className, ...props }) => {
+export function CardContainer({
+  children,
+  className,
+  ...props
+}: React.HTMLAttributes<HTMLDivElement>) {
   return (
     <div
-      className={clsx("relative perspective-[1000px] group/card", className)}
+      className={clsx("group/card perspective-[1000px]", className)}
       {...props}
     >
       {children}
     </div>
   );
-};
-
-interface CardBodyProps extends HTMLAttributes<HTMLDivElement> {
-  children: React.ReactNode;
 }
 
-export const CardBody: React.FC<CardBodyProps> = ({ children, className, ...props }) => {
+export function CardBody({
+  children,
+  className,
+  ...props
+}: React.HTMLAttributes<HTMLDivElement>) {
   return (
     <div
       className={clsx(
-        "transform-style-preserve-3d transition-transform duration-300 ease-out group-hover/card:rotate-x-2 group-hover/card:rotate-y-2",
+        "relative h-full transform-gpu rounded-3xl transition-all duration-500 group-hover/card:scale-[1.02]",
         className
       )}
+      style={{
+        transformStyle: "preserve-3d",
+      }}
       {...props}
     >
       {children}
     </div>
   );
-};
-
-interface CardItemProps extends HTMLAttributes<HTMLDivElement> {
-  children: React.ReactNode;
-  translateZ?: number | string;
-  as?: keyof JSX.IntrinsicElements;
 }
 
-export const CardItem: React.FC<CardItemProps> = ({
-  children,
-  className,
+type CardItemProps<T extends React.ElementType> = {
+  as?: T;
+  translateZ?: number | string;
+  children: React.ReactNode;
+  className?: string;
+} & Omit<React.ComponentPropsWithoutRef<T>, "as" | "children" | "className">;
+
+export function CardItem<T extends React.ElementType = "div">({
+  as,
   translateZ = 0,
-  as: Tag = "div",
+  className,
+  children,
+  style,
   ...props
-}) => {
+}: CardItemProps<T>) {
+  const Component = as || "div";
+
   return (
-    <Tag
-      className={clsx("transform-style-preserve-3d", className)}
-      style={{ transform: `translateZ(${translateZ}px)` }}
+    <Component
+      className={clsx(className)}
+      style={{
+        transform: `translateZ(${translateZ}px)`,
+        transformStyle: "preserve-3d",
+        ...(style as React.CSSProperties),
+      }}
       {...props}
     >
       {children}
-    </Tag>
+    </Component>
   );
-};
+}
