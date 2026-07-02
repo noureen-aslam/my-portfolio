@@ -149,6 +149,7 @@ export default function Projects() {
                   <CardItem
                     translateZ={90}
                     as="a"
+                    
                     href={project.link}
                     target="_blank"
                     rel="noopener noreferrer"
