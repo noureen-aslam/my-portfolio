@@ -5,12 +5,11 @@ import {
   CardBody,
   CardContainer,
   CardItem,
-} from "@/components/ui/3d-card";
-
+} from "./ui/3d-card";
 export default function Projects() {
   const projects = [
     {
-      image: "/public/voyex.png",
+      image: "/images/voyex.png",
       title: "VOYEX — Smart Trip Planner",
       description:
         "Full-stack travel planning app with curated packages, a multi-step booking wizard, payment flow, and a personal dashboard. Features PDF ticket export, canvas image download, and Web Share API.",
@@ -25,7 +24,7 @@ export default function Projects() {
       link: "https://voyex-bay.vercel.app/",
     },
     {
-      image: "/public/visionx.png",
+      image: "/images/visionx.png",
       title: "VisionX E-Certificate Verification",
       description:
         "Full-stack certificate verification platform with QR-code-based fraud prevention and real-time validation. Automated bulk certificate generation.",
@@ -33,7 +32,7 @@ export default function Projects() {
       link: "https://github.com/noureen-aslam/visionx-e-certificate",
     },
     {
-      image: "/public/sentiment.png",
+      image: "/images/sentiment.png",
       title: "Sentiment Classification Research",
       description:
         "Published research on advanced sentiment analysis using machine learning techniques.",
@@ -41,35 +40,35 @@ export default function Projects() {
       link: "https://doi.org/10.5281/zenodo.17474067",
     },
     {
-      image: "/public/phishing.png",
+      image: "/images/phishing.png",
       title: "LLM-Augmented Phishing Simulation",
       description:
         "Advanced cybersecurity project using Large Language Models for phishing detection and simulation.",
       tech: ["LLM", "Security", "Python", "AI"],
     },
     {
-      image: "/public/calorie.png",
+      image: "/images/calorie.png",
       title: "Smart Calorie Counter",
       description:
         "Computer vision application using OCR and OpenCV for automatic calorie tracking from food images.",
       tech: ["OpenCV", "OCR", "Python", "CV"],
     },
     {
-      image: "/public/iot.png",
+      image: "/images/iot.png",
       title: "MSME IoT Support System",
       description:
         "IoT-based solution for MSMEs with Raspberry Pi integration.",
       tech: ["IoT", "Raspberry Pi", "Python", "Hardware"],
     },
     {
-      image: "/public/shophera.png",
+      image: "/images/shophera.png",
       title: "Shophera E-Commerce Platform",
       description:
         "Modern e-commerce platform with authentication, cart, orders, and responsive UI.",
       tech: ["Next.js", "Firebase", "Tailwind"],
     },
     {
-      image: "/public/prime.png",
+      image: "/images/prime.png",
       title: "PrimeProperties Website",
       description:
         "Professional real estate website with listings and advanced property search.",
@@ -77,7 +76,7 @@ export default function Projects() {
       link: "https://www.primepropertiesbangalore.in/",
     },
     {
-      image: "/public/coolworld.png",
+      image: "/images/coolworld.png",
       title: "CoolWorld Website",
       description:
         "Modern business website with responsive design and interactive UI.",
