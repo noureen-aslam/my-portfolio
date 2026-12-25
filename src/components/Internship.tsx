@@ -27,6 +27,28 @@ export default function Internship() {
         <div className="max-w-5xl mx-auto">
           <div className="feature-card group hover:scale-102 transition-all duration-300 mb-8">
             <div className="flex items-start gap-4 mb-6">
+              <div className="p-4 bg-gradient-to-br from-cyan-500 to-blue-600 rounded-xl group-hover:rotate-6 transition-transform">
+                <Briefcase className="text-white" size={32} />
+              </div>
+              <div className="flex-1">
+                <h3 className="text-3xl font-bold text-white mb-2">Neuracamp (GenAIrate Technologies)</h3>
+                <p className="text-cyan-300 font-semibold text-lg">Quality Assurance Engineer Intern</p>
+              </div>
+            </div>
+            <div className="grid md:grid-cols-1 gap-6">
+              <div className="p-5 bg-gradient-to-r from-cyan-900/40 to-blue-900/40 rounded-xl border border-cyan-500/30 hover:border-cyan-500/50 transition-all">
+                <p className="text-gray-300 mb-4">Testing AI products for quality and consistency: writing and executing functional, regression and edge-case test cases for AI responses, logging and triaging defects to resolution with developers and product stakeholders, and working in an Agile team with Git-based review cycles.</p>
+                <div className="flex flex-wrap gap-2">
+                  {["AI Testing", "Manual Testing", "Regression Testing", "Defect Tracking", "Agile", "Git"].map((tech, i) => (
+                    <span key={i} className="px-3 py-1 bg-cyan-900/60 text-cyan-300 rounded-full text-xs font-semibold border border-cyan-500/30">{tech}</span>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div className="feature-card group hover:scale-102 transition-all duration-300 mb-8">
+            <div className="flex items-start gap-4 mb-6">
               <div className="p-4 bg-gradient-to-br from-pink-500 to-purple-600 rounded-xl group-hover:rotate-6 transition-transform">
                 <Briefcase className="text-white" size={32} />
               </div>
